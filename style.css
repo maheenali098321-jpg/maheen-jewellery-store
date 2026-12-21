@@ -597,6 +597,69 @@ footer > p {
         margin: 12px 0;
     }
 }
+    
+/* SHARE YOUR THOUGHTS */
+
+.thoughts-section {
+    padding: 70px 20px;
+    text-align: center;
+    background: #fffaf0;
+}
+
+.thoughts-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #b08d57;
+    margin-bottom: 12px;
+}
+
+.thoughts-section p {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+#thoughts-form {
+    max-width: 550px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#thoughts-form input,
+#thoughts-form textarea {
+    padding: 15px;
+    border: 1px solid #d6bd91;
+    border-radius: 10px;
+    font-size: 15px;
+    background: white;
+    outline: none;
+}
+
+#thoughts-form textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+#thoughts-form button {
+    background: #b08d57;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#thoughts-form button:hover {
+    background: #92703e;
+}
+
+#customer-thoughts {
+    margin-top: 40px;
+    color: #b08d57;
+}
+
 
 
     
