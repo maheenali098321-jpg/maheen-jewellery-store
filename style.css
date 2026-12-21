@@ -463,8 +463,143 @@ footer > p {
     .features {
         justify-content: center;
     }
+    
+/* SHOPPING TOOLS */
 
-    .about {
-        padding: 65px 8%;
+.shopping-tools {
+    padding: 75px 8%;
+    text-align: center;
+    background: #fffaf2;
+}
+
+.shopping-heading p,
+.custom-builder > p {
+    color: #bd9855;
+    letter-spacing: 3px;
+    font-size: 11px;
+    margin-bottom: 15px;
+}
+
+.shopping-heading h2,
+.custom-builder h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    max-width: 550px;
+    margin: 25px auto;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #bd9855;
+    outline: none;
+}
+
+.search-box button,
+.custom-builder button {
+    background: #bd9855;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    cursor: pointer;
+}
+
+.cart-box,
+.wishlist-box {
+    display: inline-block;
+    background: white;
+    padding: 25px 35px;
+    margin: 12px;
+    border: 1px solid #eadcc4;
+}
+
+.cart-box h3,
+.wishlist-box h3 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 12px;
+}
+
+/* CUSTOM BUILDER */
+
+.custom-builder {
+    padding: 75px 8%;
+    text-align: center;
+    background: white;
+}
+
+.custom-builder label {
+    display: block;
+    margin: 20px 0 10px;
+    color: #77716a;
+}
+
+.custom-builder select {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    margin: auto;
+    padding: 14px;
+    border: 1px solid #bd9855;
+    background: #fffaf2;
+}
+
+.custom-builder button {
+    margin-top: 25px;
+}
+
+#custom-result {
+    margin-top: 25px;
+    color: #98733c;
+    font-family: 'Playfair Display', serif;
+}
+
+/* PRODUCT BUTTONS */
+
+.charm-card button {
+    display: inline-block;
+    margin: 8px 3px;
+    padding: 11px 15px;
+    border: 1px solid #bd9855;
+    background: #bd9855;
+    color: white;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 11px;
+    transition: 0.3s;
+}
+
+.charm-card button:hover {
+    background: white;
+    color: #98733c;
+}
+
+@media (max-width: 600px) {
+    .search-box {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .shopping-heading h2,
+    .custom-builder h2 {
+        font-size: 28px;
+    }
+
+    .cart-box,
+    .wishlist-box {
+        display: block;
+        margin: 12px 0;
     }
 }
+
+
+    
+    
+    
+
