@@ -2,21 +2,83 @@
 // MAHEEN JEWELLERY WEBSITE
 
 // 1. Shopping Cart
+
+// ADVANCED SHOPPING CART
+
 let cart = [];
 
 function addToCart(name, price) {
-    cart.push({ name, price });
-    updateCart();
 
+    const existingProduct = cart.find(
+        item => item.name === name
+    );
+
+    if (existingProduct) {
+        existingProduct.quantity++;
+    } else {
+        cart.push({
+            name: name,
+            price: price,
+            quantity: 1
+        });
+    }
+
+    updateCart();
     alert(name + " added to your cart!");
 }
 
 function updateCart() {
+
     const cartCount = document.getElementById("cart-count");
+    const cartItems = document.getElementById("cart-items");
+    const cartTotal = document.getElementById("cart-total");
+
+    const totalQuantity = cart.reduce(
+        (sum, item) => sum + item.quantity, 0
+    );
+
+    const totalPrice = cart.reduce(
+        (sum, item) => sum + item.price * item.quantity, 0
+    );
 
     if (cartCount) {
-        cartCount.textContent = cart.length;
+        cartCount.textContent = totalQuantity;
     }
+
+    if (cartTotal) {
+        cartTotal.textContent = "$" + totalPrice.toFixed(2);
+    }
+
+    if (cartItems) {
+        cartItems.innerHTML = "";
+
+        cart.forEach((item, index) => {
+
+            const product = document.createElement("div");
+
+            product.innerHTML = `
+                <p>
+                    ${item.name} - $${item.price}
+                    × ${item.quantity}
+                </p>
+
+                <button onclick="removeFromCart(${index})">
+                    Remove
+                </button>
+            `;
+
+            cartItems.appendChild(product);
+        });
+    }
+}
+
+function removeFromCart(index) {
+
+    cart.splice(index, 1);
+
+    updateCart();
+}
+
 }
 
 // 2. Wishlist
