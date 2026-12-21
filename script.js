@@ -154,3 +154,39 @@ if (newsletterForm) {
 // 7. Welcome Message
 console.log("Welcome to MAHEEN Jewellery!");
 
+// SHARE YOUR THOUGHTS
+
+const thoughtsForm = document.getElementById("thoughts-form");
+
+if (thoughtsForm) {
+    thoughtsForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const name = document.getElementById("thought-name").value;
+        const message = document.getElementById("thought-message").value;
+
+        const review = document.createElement("div");
+        review.style.background = "#ffffff";
+        review.style.padding = "20px";
+        review.style.margin = "15px auto";
+        review.style.maxWidth = "550px";
+        review.style.borderRadius = "12px";
+        review.style.border = "1px solid #d6bd91";
+        review.style.color = "#555";
+
+        const customerName = document.createElement("h4");
+        customerName.textContent = name;
+
+        const customerMessage = document.createElement("p");
+        customerMessage.textContent = message;
+
+        review.appendChild(customerName);
+        review.appendChild(customerMessage);
+
+        document.getElementById("customer-thoughts").appendChild(review);
+
+        thoughtsForm.reset();
+        alert("Thank you for sharing your thoughts! 💛");
+    });
+}
+
