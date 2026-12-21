@@ -13,6 +13,75 @@
 </head>
 
 <body>
+    
+<!-- Shopping Cart & Search -->
+
+<section class="shopping-tools" id="shopping">
+
+    <div class="shopping-heading">
+        <p>YOUR SHOPPING EXPERIENCE</p>
+        <h2>Find Your Favourite Jewellery</h2>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="search-box">
+        <input
+            type="text"
+            id="search-input"
+            placeholder="Search necklaces, rings, charms..."
+        >
+
+        <button onclick="searchProducts()">
+            Search
+        </button>
+    </div>
+
+    <!-- Cart -->
+    <div class="cart-box">
+        <h3>My Shopping Cart 🛍️</h3>
+        <p>Items in your cart: <span id="cart-count">0</span></p>
+    </div>
+
+    <!-- Wishlist -->
+    <div class="wishlist-box">
+        <h3>My Wishlist ♡</h3>
+        <p>Your favourite jewellery pieces.</p>
+    </div>
+
+</section>
+
+<!-- Custom Jewellery Builder -->
+
+<section class="custom-builder" id="builder">
+
+    <p>DESIGN YOUR OWN STYLE</p>
+    <h2>Build Your Dream Jewellery</h2>
+
+    <label>Choose Your Charm</label>
+
+    <select id="charm-select">
+        <option value="Heart Charm">Heart Charm</option>
+        <option value="Star Charm">Star Charm</option>
+        <option value="Butterfly Charm">Butterfly Charm</option>
+        <option value="Pearl Charm">Pearl Charm</option>
+    </select>
+
+    <label>Choose Your Chain</label>
+
+    <select id="chain-select">
+        <option value="Gold Chain">Gold Chain</option>
+        <option value="Silver Chain">Silver Chain</option>
+        <option value="Rose Gold Chain">Rose Gold Chain</option>
+    </select>
+
+    <button onclick="customizeJewellery()">
+        Create My Design
+    </button>
+
+    <h3 id="custom-result">Your design will appear here.</h3>
+
+</section>
+
 
     <!-- Announcement -->
     <div class="announcement">
